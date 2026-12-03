@@ -36,6 +36,8 @@ While you can still return it, check charging, battery life, the touchscreen, sh
 
 Copy this prompt into Muse at [muse.ai](https://muse.ai). Muse has web access, so it can follow the live 3DS Hacks Guide with you.
 
+Tested with Muse — other AI chats may decline the firmware steps.
+
 ```text
 Guide me through setting up Junkdraw on an original wedge-shaped Nintendo 2DS.
 Ask if I have the console in hand. If it hasn’t arrived, give me a short gear
