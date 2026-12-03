@@ -10,7 +10,7 @@ Now it’s your kid calling you over. They beat a level, drew a monster, or reco
 
 *Less scrolling. More imagination.*
 
-Want to give your kid an original Nintendo 2DS, but the setup feels like a project? [Copy one prompt into Muse](#start-a-guided-setup). Muse walks you through setup one step at a time and waits for you to confirm what’s on screen. You handle the buttons and the SD card.
+Want to give your kid an original Nintendo 2DS, but the setup feels like a project? [Copy one prompt into Muse](#start-a-guided-setup-with-muse). Muse walks you through setup one step at a time and waits for you to confirm what’s on screen. You handle the buttons and the SD card.
 
 Once it’s set up, your kid can draw with the stylus, make a little cartoon, and play the games you picked with Wi-Fi off.
 
