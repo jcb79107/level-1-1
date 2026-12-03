@@ -10,7 +10,7 @@ Now it’s your kid calling you over. They beat a level, drew a monster, or reco
 
 *Less scrolling. More imagination.*
 
-Want to give your kid an original Nintendo 2DS, but the setup feels like a project? [Copy one prompt into an AI chat](#start-a-guided-setup). The agent walks you through setup one step at a time and waits for you to confirm what’s on screen. You handle the buttons and the SD card.
+Want to give your kid an original Nintendo 2DS, but the setup feels like a project? [Copy one prompt into Muse](#start-a-guided-setup). Muse walks you through setup one step at a time and waits for you to confirm what’s on screen. You handle the buttons and the SD card.
 
 Once it’s set up, your kid can draw with the stylus, make a little cartoon, and play the games you picked with Wi-Fi off.
 
@@ -32,9 +32,9 @@ While you can still return it, check charging, battery life, the touchscreen, sh
 2. **Add homebrew if you want it.** Follow the [optional drawing and animation setup](HOMEBREW.md) to try Junkdraw.
 3. **Try it the way your kid will use it.** Turn Wi-Fi off, review parental controls and browser access, and launch each pick. Save and reopen a creation. Keep setup tools out of the way and decide together how photos and recordings get shared.
 
-## Start a guided setup
+## Start a guided setup with Muse
 
-Copy this prompt into an AI chat with web access.
+Copy this prompt into Muse at [muse.ai](https://muse.ai). Muse has web access, so it can follow the live 3DS Hacks Guide with you.
 
 ```text
 Guide me through setting up Junkdraw on an original wedge-shaped Nintendo 2DS.
