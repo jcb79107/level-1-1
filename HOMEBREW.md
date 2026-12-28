@@ -4,7 +4,7 @@ Add one app to the original wedge-shaped Nintendo 2DS. [Junkdraw](https://github
 
 **Status: not yet verified on an original 2DS.** These steps were checked against Junkdraw’s source code, but nobody has recorded a hands-on pass. Its developer also says 0.5.2 [“might be unstable for a while”](https://github.com/randomouscrap98/3ds_junkdraw/releases/tag/0.5.2) after a rewrite, so save often.
 
-Want Muse to guide you one step at a time? Use the [guided setup walkthrough](WALKTHROUGH.md) on a computer, not a phone.
+Want Muse to guide you one step at a time? Use the [guided setup prompt](README.md#start-a-guided-setup-with-muse) on a computer, not a phone.
 
 ## Set up Homebrew Launcher
 
@@ -35,7 +35,7 @@ Pass when all four boxes are checked. If one fails, note the step, your Junkdraw
 After Junkdraw passes, preview two themes and let your kid pick. “Mario or Yoshi?” is plenty. A bright stock color works too.
 
 1. **Use a theme you already have.** Open **HOME Menu Settings → Change Theme** and pick it. [Nintendo’s theme instructions](https://en-americas-support.nintendo.com/app/answers/detail/a_id/12420/p/172)
-2. **Or use a custom theme.** If Anemone3DS is available from your [homebrew setup](https://3ds.hacks.guide/finalizing-setup.html), copy a compatible theme ZIP you’re allowed to use to `/themes/` on the SD card with the console powered off. Open Anemone3DS, preview the theme, and use its normal single-theme install. [Anemone3DS instructions](https://github.com/astronautlevel2/Anemone3DS/wiki/Usage)
+2. **Or use a custom theme.** If Anemone3DS is available from your [homebrew setup](https://3ds.hacks.guide/finalizing-setup.html), copy a compatible theme ZIP you’re allowed to use, without unzipping it, to `/themes/` on the SD card with the console powered off. Safely eject and reinsert the card. Open Anemone3DS, preview the theme, and use its normal single-theme install. [Anemone3DS instructions](https://github.com/astronautlevel2/Anemone3DS/wiki/Usage)
 3. **Check it.** Restart with wireless off. Confirm the theme is still there and Junkdraw opens. To go back, choose a stock theme under **Change Theme**. If the theme menu or your chosen theme is unavailable, skip this step.
 
 When you’re done, run [The First Handoff](QUICKSTART.md#the-first-handoff).

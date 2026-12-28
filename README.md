@@ -158,7 +158,7 @@ After Junkdraw passes, preview a few of these community-made themes on your comp
 - **Pikachu** · [Cosplay Pikachu](https://themeplaza.art/item/134520)
 - **Animal Crossing** · [Animal Crossing Panorama](https://themeplaza.art/item/3220)
 
-Keep wireless off on the 2DS. Download the theme ZIP on your computer. With the console powered off, copy the ZIP as-is into `/themes/` at the root of the SD card. Safely eject and reinsert the card, then preview and install the theme in Anemone3DS. Restart offline and check that the theme sticks and Junkdraw still opens. If the theme is unavailable, try another or stick with a stock color. [Anemone3DS instructions](https://github.com/astronautlevel2/Anemone3DS/wiki/Usage)
+Download the theme ZIP on your computer, then follow the [theme steps](HOMEBREW.md#optional-pick-a-home-menu-theme). If the theme is unavailable, try another or stick with a stock color.
 
 ## What’s planned
 
@@ -167,4 +167,4 @@ Keep wireless off on the 2DS. Download the theme ZIP on your computer. With the 
 3. **Pilot setup with parents.** Try all three paths. Publish v1 after families can repeat setup and open games and saved creations offline.
 4. **Add creative apps slowly.** Each one has to meet the [offline-first checklist](HOMEBREW.md#what-an-app-needs-to-make-the-list).
 
-Level 1-1 is an independent project. Nintendo, Nintendo 2DS, and Mii are Nintendo marks.
+Inspired by [WiiReady](https://github.com/jcb79107/wiiready). Level 1-1 is an independent project. Nintendo, Nintendo 2DS, and Mii are Nintendo marks.
