@@ -4,7 +4,7 @@ Add one app to the original wedge-shaped Nintendo 2DS. [Junkdraw](https://github
 
 **Status: not yet verified on an original 2DS.** These steps were checked against Junkdraw’s source code, but nobody has recorded a hands-on pass. Its developer also says 0.5.2 [“might be unstable for a while”](https://github.com/randomouscrap98/3ds_junkdraw/releases/tag/0.5.2) after a rewrite, so save often.
 
-Want Muse to guide you one step at a time? Use the [guided setup walkthrough](WALKTHROUGH.md).
+Want Muse to guide you one step at a time? Use the [guided setup walkthrough](WALKTHROUGH.md) on a computer, not a phone.
 
 ## Set up Homebrew Launcher
 

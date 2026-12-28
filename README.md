@@ -16,7 +16,7 @@ Want to give your kid an original Nintendo 2DS, but the setup feels like a proje
 | --- | --- | --- |
 | **Stock only** | You want games, photos, and sounds without changing the firmware. | [Stock checklist](QUICKSTART.md) |
 | **Do it yourself** | You’re fine copying files to an SD card and following a written guide. | [Manual homebrew setup](HOMEBREW.md) |
-| **Guided by AI** | You want one step at a time, with someone waiting while you check the screen. | [Copy the Muse prompt](#start-a-guided-setup-with-muse) |
+| **Guided by AI** | You want one step at a time, with someone waiting while you check the screen. Use Muse on a computer, not a phone. | [Copy the Muse prompt](#start-a-guided-setup-with-muse) |
 
 The goal is a 2DS your kid can use with Wi-Fi off: the games you picked, plus drawing and flipbook cartoons if you add homebrew.
 
@@ -62,13 +62,16 @@ Put their favorites where they can find them and pick a stock color. If you fini
 
 ## Start a guided setup with Muse
 
-Copy this prompt into Muse at [muse.ai](https://muse.ai). Muse has web access, so it can follow the live 3DS Hacks Guide with you. You handle the buttons and the SD card.
+**Use Muse on a computer, not your phone.** You’ll download files and copy them to the 2DS’s SD card, so you need a computer with an SD card slot or a USB card reader.
+
+On that computer, open [muse.ai](https://muse.ai) and paste in this prompt. Muse has web access, so it can follow the live 3DS Hacks Guide with you. You handle the buttons and the SD card.
 
 Tested with Muse, though a full run through the Junkdraw test hasn’t been recorded yet. Other AI chats may decline the firmware steps. If Muse isn’t available, the [manual setup](HOMEBREW.md) covers the same ground.
 
 ```text
 Guide me through setting up Junkdraw on an original wedge-shaped Nintendo 2DS.
-I’ll handle the console and all SD card changes.
+I’ll handle the console and all SD card changes. I should be using you on a
+computer, not a phone, because I need to copy files to the SD card.
 
 RULES FOR THE WHOLE SETUP
 - Give one action at a time, with the guide link, what I should see, and a
@@ -92,6 +95,8 @@ RULES FOR THE WHOLE SETUP
   check my current screen before continuing.
 
 1. CHECK WHAT I HAVE
+Ask if I’m on a computer with an SD card slot or USB card reader. If I’m on a
+phone, ask me to switch to a computer and paste this prompt there before we start.
 Ask if I’m pasting a progress note, then if I have the console in hand. If it
 hasn’t arrived, give me a short gear checklist and stop there. If I have another
 model, pause and point me to the guide for that model. Ask if the stock console
