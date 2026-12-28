@@ -29,6 +29,7 @@ Level 1-1 is still a pilot. As of December 27, 2026, the firmware step has been 
 | Stock checklist | **Not yet verified** by a recorded run on an original 2DS. |
 | Custom firmware | **Tested on original 2DS.** The guide’s authors report it works on [every retail 3DS-family console](https://3ds.hacks.guide/key-information.html). |
 | Junkdraw 0.5.2 | **Not yet verified** on an original 2DS. The steps were checked against the app’s source code. |
+| DS and 3DS games on the SD card | **Not yet verified** on an original 2DS. The steps follow the tools’ official instructions. |
 | HOME Menu themes | **Not yet verified** on an original 2DS. |
 | Other 3DS-family models | **Not tested.** These instructions are for the original wedge-shaped 2DS. |
 
@@ -58,7 +59,7 @@ Optional. This stage changes the console’s firmware, which carries a small ris
 
 ### Stage 3: Make it theirs
 
-Put their favorites where they can find them and pick a stock color. If you finished Stage 2, you can add a [custom theme](#premade-home-menu-themes). Then run [The First Handoff](QUICKSTART.md#the-first-handoff).
+Put their favorites where they can find them and pick a stock color. If you finished Stage 2, you can [copy DS and 3DS cartridges you own to the SD card](GAMES.md) and add a [custom theme](#premade-home-menu-themes). Then run [The First Handoff](QUICKSTART.md#the-first-handoff).
 
 ## Start a guided setup with Muse
 
@@ -127,7 +128,20 @@ Have me save as Ball test, close the app, power off and on, confirm wireless is
 still off, then load the save. Check all three drawings, set Page Loop Last Pg
 again (it isn’t saved with the drawing), and flip through them once more.
 
-4. THEME (OPTIONAL)
+4. MY OWN GAMES (OPTIONAL)
+After the Junkdraw test, ask if I want to copy DS or 3DS cartridges I own to the
+SD card. Only help with cartridges I have in hand. Don’t find or link to game
+downloads. Check free space first, and offer to back up cartridge saves with
+Checkpoint. Follow these live pages one step at a time:
+- Copy a DS cartridge or install a 3DS one:
+  https://3ds.hacks.guide/dumping-titles-and-game-cartridges.html
+- Install TWiLight Menu++ to play DS copies:
+  https://wiki.ds-homebrew.com/twilightmenu/installing-3ds
+- Add HOME Menu icons for DS games:
+  https://wiki.ds-homebrew.com/ds-index/forwarders
+Have me check that each game launches, saves, and reopens with wireless off.
+
+5. THEME (OPTIONAL)
 After I confirm the Junkdraw test passed, ask if we want a HOME Menu theme.
 Let my kid pick a favorite, like Mario, Yoshi, or Kirby, from two options I’ve
 previewed. If we already have a theme, use HOME Menu Settings → Change Theme.
@@ -139,13 +153,13 @@ If themes are unavailable or we want to skip, move on.
 Restart with wireless off and confirm the theme sticks and Junkdraw still opens.
 To undo it, pick a stock theme in HOME Menu Settings → Change Theme.
 
-5. THE FIRST HANDOFF
+6. THE FIRST HANDOFF
 Have me confirm each of these, one at a time: wireless is off after a restart;
 parental controls are reviewed; each game we picked launches; Junkdraw opens and
 Ball test reloads; my kid can get back to their favorite activities; and I know
-how to undo the theme, Junkdraw, and firmware changes. For firmware removal, point
-me to https://3ds.hacks.guide/uninstall-cfw.html and explain its warnings, but
-don’t start it. Finish with what I confirmed, what I skipped, and my progress note.
+how to undo the theme, copied games, Junkdraw, and firmware changes. For firmware
+removal, point me to https://3ds.hacks.guide/uninstall-cfw.html and explain its
+warnings, but don’t start it. Finish with what I confirmed, what I skipped, and my progress note.
 ```
 
 ## Premade HOME Menu themes
@@ -164,7 +178,8 @@ Download the theme ZIP on your computer, then follow the [theme steps](HOMEBREW.
 
 1. **Test the basics on an original 2DS.** Run the stock checklist and The First Handoff.
 2. **Pilot Junkdraw on an original 2DS.** Pass the [quick test](HOMEBREW.md#quick-test-on-an-original-2ds) offline and check that the [optional theme](HOMEBREW.md#optional-pick-a-home-menu-theme) sticks after a restart.
-3. **Pilot setup with parents.** Try all three paths. Publish v1 after families can repeat setup and open games and saved creations offline.
-4. **Add creative apps slowly.** Each one has to meet the [offline-first checklist](HOMEBREW.md#what-an-app-needs-to-make-the-list).
+3. **Test copied games on an original 2DS.** Run [one DS and one 3DS cartridge](GAMES.md) through install, save, and reopen offline.
+4. **Pilot setup with parents.** Try all three paths. Publish v1 after families can repeat setup and open games and saved creations offline.
+5. **Add creative apps slowly.** Each one has to meet the [offline-first checklist](HOMEBREW.md#what-an-app-needs-to-make-the-list).
 
 Inspired by [WiiReady](https://github.com/jcb79107/wiiready). Level 1-1 is an independent project. Nintendo, Nintendo 2DS, and Mii are Nintendo marks.

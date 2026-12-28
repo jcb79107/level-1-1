@@ -30,6 +30,10 @@ Use Junkdraw 0.5.2 and a new test project. After copying the app to the SD card,
 
 Pass when all four boxes are checked. If one fails, note the step, your Junkdraw and Luma3DS versions, and what appeared on screen.
 
+## Optional: Add games you own
+
+[Copy your DS and 3DS cartridges to the SD card](GAMES.md) so your kid can switch games without swapping cards.
+
 ## Optional: Pick a HOME Menu theme
 
 After Junkdraw passes, preview two themes and let your kid pick. “Mario or Yoshi?” is plenty. A bright stock color works too.
@@ -44,6 +48,7 @@ When you’re done, run [The First Handoff](QUICKSTART.md#the-first-handoff).
 
 - **Theme.** Choose a stock theme in **HOME Menu Settings → Change Theme**.
 - **Junkdraw.** Power off the console and delete only `/3ds/3ds_junkdraw.3dsx` from the SD card. Drawings live in `/3ds/junkdraw/saves/`. Copy that folder to your computer if you want to keep them.
+- **Copied games.** Follow [Remove a game](GAMES.md#remove-a-game), and back up saves first.
 - **Custom firmware.** Removing it is riskier than leaving it alone, and it can make the console unusable in some cases. Don’t use it to fix a problem. If you still want to go back to stock, read every warning in the guide first. [Uninstall CFW](https://3ds.hacks.guide/uninstall-cfw.html)
 
 ## What an app needs to make the list
