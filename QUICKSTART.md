@@ -19,6 +19,20 @@ Use this checklist with the original wedge-shaped Nintendo 2DS. You’ll need th
 
 - [ ] From the HOME Menu, open **HOME Menu Settings** at the upper left of the lower screen. Find **Wireless Communication**, select **Off**, and check that the wireless light is off. [Nintendo’s wireless settings instructions](https://en-americas-support.nintendo.com/app/answers/detail/a_id/253/p/605/c/991)
 - [ ] Power the 2DS off and back on. With wireless still off, launch the game, resume the save, and reopen the photo, recording, and Mii. If a pick requires a connection, leave it out of the offline lineup.
-- [ ] Give your kid one thing to try. “Can you give your Mii a voice?” is enough to get started.
 
-Want to draw and animate with the stylus? Try the [optional homebrew setup](HOMEBREW.md).
+That’s Stage 1 done. Want to draw and animate with the stylus before you hand it over? Try the [optional homebrew setup](HOMEBREW.md).
+
+## The First Handoff
+
+Run this last, whichever path you took. Skip the lines marked *homebrew* if you kept the console stock.
+
+- [ ] Wireless is off, and stays off after a restart.
+- [ ] You’ve reviewed parental controls, including browser access.
+- [ ] Every game you picked launches.
+- [ ] Every creative app you picked launches.
+- [ ] Something your kid made has been saved, closed, and reopened. *Homebrew:* a Junkdraw drawing has too.
+- [ ] *Homebrew:* setup tools are out of the way on the HOME Menu.
+- [ ] *Homebrew:* you know [how to undo the optional changes](HOMEBREW.md#undo-the-optional-changes).
+- [ ] Your kid can press HOME and find their favorite game and creative app without help.
+
+Then give them one thing to try. “Can you give your Mii a voice?” is enough to get started.
